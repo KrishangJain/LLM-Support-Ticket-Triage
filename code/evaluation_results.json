@@ -1,0 +1,42 @@
+[
+  {
+    "message_id": 1,
+    "intent_match": 1,
+    "priority_match": 1,
+    "schema_valid": 1,
+    "suggested_reply_quality": 4,
+    "total_score": 7
+  },
+  {
+    "message_id": 2,
+    "intent_match": 1,
+    "priority_match": 1,
+    "schema_valid": 1,
+    "suggested_reply_quality": 4,
+    "total_score": 7
+  },
+  {
+    "message_id": 4,
+    "intent_match": 1,
+    "priority_match": 0,
+    "schema_valid": 1,
+    "suggested_reply_quality": 4,
+    "total_score": 6
+  },
+  {
+    "message_id": 8,
+    "intent_match": 1,
+    "priority_match": 0,
+    "schema_valid": 1,
+    "suggested_reply_quality": 4,
+    "total_score": 6
+  },
+  {
+    "message_id": 10,
+    "intent_match": 1,
+    "priority_match": 0,
+    "schema_valid": 1,
+    "suggested_reply_quality": 5,
+    "total_score": 7
+  }
+]

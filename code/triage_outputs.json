@@ -1,0 +1,132 @@
+[
+  {
+    "intent": "refund",
+    "priority": "high",
+    "entities": {
+      "order_id": "A1029",
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": null,
+      "tracking_id": null
+    },
+    "suggested_reply": "We'll process a refund for the duplicate charge. Please allow 3-5 business days for the refund to be processed.",
+    "next_action": "Process refund for order A1029"
+  },
+  {
+    "intent": "delivery_issue",
+    "priority": "high",
+    "entities": {
+      "order_id": null,
+      "tracking_id": "7891",
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": null
+    },
+    "suggested_reply": "Sorry to hear that your package hasn't arrived. We'll look into this for you. Can you please provide more details about your order?",
+    "next_action": "Investigate delivery issue and contact customer for more information"
+  },
+  {
+    "intent": "address_change",
+    "priority": "high",
+    "entities": {
+      "order_id": "44321",
+      "tracking_id": null,
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": null
+    },
+    "suggested_reply": "We'd be happy to help you update your shipping address. Can you please confirm your new address so we can make the necessary changes?",
+    "next_action": "Update customer's shipping address in the system"
+  },
+  {
+    "intent": "cancel_subscription",
+    "priority": "high",
+    "entities": {
+      "order_id": null,
+      "tracking_id": null,
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": null
+    },
+    "suggested_reply": "We can cancel your subscription effective immediately. Please allow 24 hours for the change to take effect.",
+    "next_action": "Cancel subscription for the customer's account"
+  },
+  {
+    "intent": "coupon_issue",
+    "priority": "medium",
+    "entities": {
+      "order_id": null,
+      "tracking_id": null,
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": "HELIO10"
+    },
+    "suggested_reply": "Sorry to hear that the discount code HELIO10 isn't working for you. Can you please try again or contact us so we can assist you further?",
+    "next_action": "Ask customer to try applying the code again and if it still doesn't work, escalate to a specialist for further assistance"
+  },
+  {
+    "intent": "return_request",
+    "priority": "low",
+    "entities": {
+      "order_id": null,
+      "tracking_id": null,
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": null
+    },
+    "suggested_reply": "I'd be happy to help you with a return. Can you please provide your order ID so I can assist you further?",
+    "next_action": "Request order ID from customer"
+  },
+  {
+    "intent": "invoice_request",
+    "priority": "low",
+    "entities": {
+      "order_id": null,
+      "tracking_id": null,
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": null
+    },
+    "suggested_reply": "We can provide you with an invoice for last month's orders. Please let us know if you need any further assistance.",
+    "next_action": "Generate invoice for last month's orders"
+  },
+  {
+    "intent": "bug_report",
+    "priority": "high",
+    "entities": {
+      "order_id": null,
+      "tracking_id": null,
+      "platform": "ios",
+      "money_amount": null,
+      "coupon": null
+    },
+    "suggested_reply": "Sorry to hear that the app is crashing. Can you please try restarting the app and see if the issue persists?",
+    "next_action": "Investigate the crash report and reach out to the development team for assistance"
+  },
+  {
+    "intent": "data_request",
+    "priority": "low",
+    "entities": {
+      "order_id": null,
+      "tracking_id": null,
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": null
+    },
+    "suggested_reply": "You can download your data by logging into your account and navigating to the settings section.",
+    "next_action": "Review GDPR request and provide data download instructions"
+  },
+  {
+    "intent": "password_reset",
+    "priority": "high",
+    "entities": {
+      "order_id": null,
+      "tracking_id": null,
+      "platform": "unknown",
+      "money_amount": null,
+      "coupon": null
+    },
+    "suggested_reply": "We're happy to help you reset your password. Please try clicking the reset link again or contact us if you continue to experience issues.",
+    "next_action": "Investigate password reset link delivery issue"
+  }
+]
